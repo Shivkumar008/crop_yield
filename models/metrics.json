@@ -1,0 +1,25 @@
+{
+  "best_model": "Random Forest",
+  "results": {
+    "Linear Regression": {
+      "MAE": 63.8849,
+      "RMSE": 389.6808,
+      "R2": 0.8105
+    },
+    "Decision Tree": {
+      "MAE": 10.6166,
+      "RMSE": 167.3916,
+      "R2": 0.965
+    },
+    "Random Forest": {
+      "MAE": 9.4424,
+      "RMSE": 126.0175,
+      "R2": 0.9802
+    },
+    "Gradient Boosting": {
+      "MAE": 12.0569,
+      "RMSE": 139.5298,
+      "R2": 0.9757
+    }
+  }
+}

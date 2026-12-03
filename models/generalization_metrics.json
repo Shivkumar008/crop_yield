@@ -1,0 +1,68 @@
+{
+  "Random Split": {
+    "Linear Regression": {
+      "MAE": 63.8849,
+      "RMSE": 389.6808,
+      "R2": 0.8105
+    },
+    "Decision Tree": {
+      "MAE": 10.6166,
+      "RMSE": 167.3916,
+      "R2": 0.965
+    },
+    "Random Forest": {
+      "MAE": 9.4424,
+      "RMSE": 126.0175,
+      "R2": 0.9802
+    },
+    "Gradient Boosting": {
+      "MAE": 12.0569,
+      "RMSE": 139.5298,
+      "R2": 0.9757
+    }
+  },
+  "Unseen Years (>2015)": {
+    "Linear Regression": {
+      "MAE": 58.4867,
+      "RMSE": 299.5313,
+      "R2": 0.8762
+    },
+    "Decision Tree": {
+      "MAE": 10.7416,
+      "RMSE": 140.4696,
+      "R2": 0.9728
+    },
+    "Random Forest": {
+      "MAE": 10.6789,
+      "RMSE": 144.3263,
+      "R2": 0.9713
+    },
+    "Gradient Boosting": {
+      "MAE": 11.538,
+      "RMSE": 156.1822,
+      "R2": 0.9663
+    }
+  },
+  "Unseen States (Spatial)": {
+    "Linear Regression": {
+      "MAE": 48.3869,
+      "RMSE": 331.6845,
+      "R2": -410.7748
+    },
+    "Decision Tree": {
+      "MAE": 35.5415,
+      "RMSE": 444.0882,
+      "R2": -1312.6512
+    },
+    "Random Forest": {
+      "MAE": 35.6029,
+      "RMSE": 421.7215,
+      "R2": -1280.2351
+    },
+    "Gradient Boosting": {
+      "MAE": 38.5969,
+      "RMSE": 425.7037,
+      "R2": -839.6511
+    }
+  }
+}
